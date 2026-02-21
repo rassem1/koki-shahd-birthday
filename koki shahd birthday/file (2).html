@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy 22nd Birthday Shahd! 💕</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Georgia', serif;
+            overflow-x: hidden;
+            background: linear-gradient(45deg, 
+                #ff9a9e, #fecfef, #fecfef, #fad0c4,
+                #fad0c4, #ffd1ff, #a8edea, #fed6e3);
+            background-size: 400% 400%;
+            animation: gentleGradient 8s ease infinite;
+            min-height: 100vh;
+        }
+        
+        @keyframes gentleGradient {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+        
+        .logout-btn {
+            position: fixed;
+            top: 20px;
+            right: 20px;
+            background: rgba(255, 255, 255, 0.3);
+            border: 1px solid rgba(255, 255, 255, 0.5);
+            color: white;
+            padding: 10px 20px;
+            border-radius: 25px;
+            cursor: pointer;
+            text-decoration: none;
+            transition: all 0.3s ease;
+            z-index: 1000;
+        }
+        
+        .logout-btn:hover {
+            background: rgba(255, 255, 255, 0.4);
+        }
+        
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 40px 20px;
+            position: relative;
+            z-index: 10;
+        }
+        
+        .hero-section {
+            text-align: center;
+            margin-bottom: 60px;
+            animation: fadeInUp 1.5s ease;
+        }
+        
+        @keyframes fadeInUp {
+            0% {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            100% {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        .hero-section h1 {
+            font-size: 3.5rem;
+            color: #fff;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 8px rgba(0,0,0,0.3);
+            animation: gentlePulse 3s ease-in-out infinite;
+        }
+        
+        @keyframes gentlePulse {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.02); }
+        }
+        
+        .age-highlight {
+            font-size: 2rem;
+            color: #fff;
+            margin-bottom: 20px;
+            text-shadow: 1px 1px 4px rgba(0,0,0,0.3);
+            opacity: 0.9;
+        }
+        
+        .hero-subtitle {
+            font-size: 1.3rem;
+            color: #fff;
+            text-shadow: 1px 1px 4px rgba(0,0,0,0.3);
+            font-style: italic;
+            margin-bottom: 40px;
+        }
+        
+        .content-sections {
+            display: grid;
+            gap: 40px;
+            animation: fadeIn 2s ease 0.5s both;
+        }
+        
+        @keyframes fadeIn {
+            0% { opacity: 0; }
+            100% { opacity: 1; }
+        }
+        
+        .section {
+            background: rgba(255, 255, 255, 0.15);
+            backdrop-filter: blur(15px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            border-radius: 20px;
+            padding: 30px;
+            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease;
+        }
+        
+        .section:hover {
+            transform: translateY(-5px);
+        }
+        
+        .section h2 {
+            color: #fff;
+            font-size: 1.8rem;
+            margin-bottom: 20px;
+            text-shadow: 1px 1px 4px rgba(0,0,0,0.3);
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        
+        .section p {
+            color: #fff;
+            font-size: 1.1rem;
+            line-height: 1.7;
+            text-shadow: 1px 1px 2px rgba(0,0,0,0.2);
+            text-align: justify;
+        }
+        
+        .memory-section {
+            background: rgba(255, 182, 193, 0.2);
+        }
+        
+        .kindness-section {
+            background: rgba(144, 238, 144, 0.2);
+        }
+        
+        .accomplishments-section {
+            background: rgba(255, 218, 185, 0.2);
+        }
+        
+        .final-message {
+            text-align: center;
+            margin-top: 50px;
+            padding: 40px;
+            background: rgba(255, 255, 255, 0.2);
+            border-radius: 20px;
+            backdrop-filter: blur(15px);
+            animation: fadeIn 2.5s ease 1s both;
+        }
+        
+        .final-message h2 {
+            color: #fff;
+            font-size: 2rem;
+            margin-bottom: 20px;
+            text-shadow: 2px 2px 6px rgba(0,0,0,0.3);
+        }
+        
+        .final-message p {
+            color: #fff;
+            font-size: 1.2rem;
+            font-style: italic;
+            text-shadow: 1px 1px 3px rgba(0,0,0,0.3);
+        }
+        
+        .floating-hearts {
+            position: fixed;
+            width: 20px;
+            height: 20px;
+            color: rgba(255, 255, 255, 0.7);
+            font-size: 20px;
+            animation: floatUp 6s linear infinite;
+            pointer-events: none;
+        }
+        
+        @keyframes floatUp {
+            0% {
+                transform: translateY(100vh) rotate(0deg);
+                opacity: 0;
+            }
+            10% {
+                opacity: 1;
+            }
+            90% {
+                opacity: 1;
+            }
+            100% {
+                transform: translateY(-100px) rotate(360deg);
+                opacity: 0;
+            }
+        }
+        
+        @media (max-width: 768px) {
+            .hero-section h1 {
+                font-size: 2.5rem;
+            }
+            .container {
+                padding: 20px 15px;
+            }
+            .section {
+                padding: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <a href="login.html" class="logout-btn">← Logout</a>
+    
+    <div class="container">
+        <div class="hero-section">
+            <h1>Happy Birthday Shahd! 🌹</h1>
+            <div class="age-highlight">✨ 22 Years of Beautiful Memories ✨</div>
+            <p class="hero-subtitle">Today we /p>
+        </div>
+        
+        <div class="content-sections">
+            <div class="section kindness-section">
+                <h2>💖 Your Beautiful Heart</h2>
+                <p>
+
+                </p>
+            </div>
+            
+            <div class="section memory-section">
+                <h2>🌸 Our Favorite Memory</h2>
+                <p>
+                    <strong>[Memory]</strong> -
+                </p>
+            </div>
+            
+            <div class="section accomplishments-section">
+                <h2>🌟 So Proud of You</h2>
+                <p>
+
+                </p>
+            </div>
+        </div>
+        
+        <div class="final-message">
+            <h2>💕 You Are Loved Beyond Words</h2>
+            <p>
+                 🎂✨
+            </p>
+        </div>
+    </div>
+
+    <script>
+        // Create floating hearts
+        function createHeart() {
+            const heart = document.createElement('div');
+            heart.className = 'floating-hearts';
+            heart.innerHTML = ['💕', '💖', '💗', '🌸', '✨', '🦋'][Math.floor(Math.random() * 6)];
+            heart.style.left = Math.random() * 100 + 'vw';
+            heart.style.animationDelay = Math.random() * 6 + 's';
+            heart.style.animationDuration = (4 + Math.random() * 4) + 's';
+            document.body.appendChild(heart);
+            
+            setTimeout(() => {
+                heart.remove();
+            }, 8000);
+        }
+        
+        // Create hearts periodically
+        setInterval(createHeart, 800);
+        
+        // Initial hearts
+        for (let i = 0; i < 5; i++) {
+            setTimeout(createHeart, i * 1000);
+        }
+    </script>
+</body>
+</html>
